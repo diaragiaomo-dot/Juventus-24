@@ -1,0 +1,6 @@
+{
+  "name": "Juventus Fan Portal",
+  "description": "Portale completo sulla Juventus con storia, rosa e statistiche dei giocatori, palmarès, contatti, blog per articoli e un forum interattivo per i tifosi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
